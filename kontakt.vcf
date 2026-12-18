@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Saner;Philippe;;;
+FN:Philippe Saner
+ORG:Saner Holzbau
+TEL;TYPE=CELL,WORK:+41795191820
+EMAIL;TYPE=WORK:philippe@sanerholzbau.ch
+ADR;TYPE=WORK:;;Obere Grabenstrasse 24a;Büsserach;;4227;Schweiz
+URL:https://sanerholzbau.ch/
+END:VCARD
